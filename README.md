@@ -1,5 +1,5 @@
 ### Hi there 👋
- 📫 How to reach me: [jranasinghe40@gmail.com](jranasinghe40@gmail.com)
+
  
 <hr>
 
